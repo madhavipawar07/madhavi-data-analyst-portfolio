@@ -1,7 +1,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, Download, Github, Linkedin } from "lucide-react";
+import { ArrowDown, Github, Linkedin } from "lucide-react";
 import AnalyticsScene from "./AnalyticsScene";
 
 export default function Hero() {
@@ -34,20 +34,6 @@ export default function Hero() {
             analytics, visualization, and transforming raw data into
             meaningful business insights.
           </p>
-
-          <div className="hero-buttons">
-            <a href="#projects" className="primary-btn">
-              Explore My Work <ArrowDown size={17} />
-            </a>
-
-            <a
-              href="/Madhavi_Pravin_Pawar_Resume.pdf"
-              download
-              className="secondary-btn"
-            >
-              <Download size={17} /> Download Resume
-            </a>
-          </div>
 
           <div className="hero-socials">
             <a

@@ -7,7 +7,8 @@ import {
   BarChart3,
   Code2,
   CalendarDays,
-  Award
+  Award,
+  Download
 } from "lucide-react";
 
 export default function About() {
@@ -30,6 +31,7 @@ export default function About() {
       {/* Introduction Cards */}
       <div className="about-intro-grid">
 
+        {/* Profile Card */}
         <motion.div
           className="about-main-card glass-card"
           initial={{ opacity: 0, y: 25 }}
@@ -40,6 +42,16 @@ export default function About() {
           <div className="about-avatar">MP</div>
 
           <span className="about-role">ASPIRING DATA ANALYST</span>
+
+          {/* Download Resume Button */}
+          <a
+            href="/Madhavi_Pravin_Pawar_Resume.pdf"
+            download="Madhavi_Pawar_Resume.pdf"
+            className="about-resume-button"
+          >
+            <Download size={15} />
+            <span>Download Resume</span>
+          </a>
 
           <h3>Madhavi Pawar</h3>
 
@@ -56,6 +68,7 @@ export default function About() {
           </p>
         </motion.div>
 
+        {/* Interests Card */}
         <motion.div
           className="about-interest-card glass-card"
           initial={{ opacity: 0, y: 25 }}
@@ -68,6 +81,7 @@ export default function About() {
           <h3>My Interests</h3>
 
           <div className="interest-list">
+
             <div className="interest-item">
               <Code2 />
               <div>
@@ -91,6 +105,7 @@ export default function About() {
                 <span>Power BI and Matplotlib</span>
               </div>
             </div>
+
           </div>
         </motion.div>
 

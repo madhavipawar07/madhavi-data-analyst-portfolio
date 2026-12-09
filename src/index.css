@@ -1355,3 +1355,60 @@ section {
     justify-content: center;
   }
 }
+
+.about-resume-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0 45px;
+}
+
+.about-resume-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 25px;
+  color: #061426;
+  background: #36d9f5;
+  border: 1px solid #36d9f5;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.about-resume-button:hover {
+  background: transparent;
+  color: #36d9f5;
+  box-shadow: 0 0 18px rgba(54, 217, 245, 0.25);
+  transform: translateY(-3px);
+}
+
+/* About Section - Download Resume Button */
+
+.about-resume-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: fit-content;
+  margin-top: 14px;
+  margin-bottom: 10px;
+  padding: 9px 15px;
+  color: #061426;
+  background: #36d9f5;
+  border: 1px solid #36d9f5;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.about-resume-button:hover {
+  background: transparent;
+  color: #36d9f5;
+  box-shadow: 0 0 15px rgba(54, 217, 245, 0.2);
+  transform: translateY(-2px);
+}
